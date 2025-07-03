@@ -1,4 +1,5 @@
 Welcome to the AITest wiki!
 
-[SRE Home Page]( https://github.com/pardeepkumarepam/AITest/wiki/SRE-Home-Page)
+- [Devops Home Page](https://github.com/pardeepkumarepam/AITest/wiki/Devops-Home-Page)
+- [SRE Home Page]( https://github.com/pardeepkumarepam/AITest/wiki/SRE-Home-Page)
 
